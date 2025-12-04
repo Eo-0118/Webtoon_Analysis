@@ -49,6 +49,7 @@
 ## 5. 디렉토리 구조
 - `notebooks/`: 데이터 분석 과정이 담긴 Jupyter Notebook 파일
 - `data/`: 분석에 사용된 주요 데이터 파일
+           *참고: 용량이 큰 원본 데이터(댓글 .csv 파일)는 GitHub 저장소에 포함되지 않았습니다.*
 - `reports/`: 프로젝트 최종 결과 보고서
 - `images/`: 노트북 또는 보고서에 사용된 이미지
 - `drivers/`: 웹 스크래핑에 사용된 `chromedriver`
